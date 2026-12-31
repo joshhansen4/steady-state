@@ -1,4 +1,4 @@
-const C='steady-1',F=['./','font-regular.ttf','font-bold.ttf','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const C='steady-2',F=['./','fraunces.ttf','inter-400.ttf','inter-600.ttf','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(clients.claim()));
 // Newest version when online, saved copy when not
